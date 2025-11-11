@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMP Negeri 42 Jakarta</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #f8f9fa;
+    }
+
+    /* ===== Navbar ===== */
+    nav {
+      background-color: #a50000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      color: white;
+    }
+
+    nav .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      text-decoration: underline;
+    }
+
+    /* ===== Hero Section ===== */
+    .hero {
+      position: relative;
+      height: 80vh;
+      background: url('https://images.unsplash.com/photo-1596495577886-d920f1fb7238?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0,0,0,0.5);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-content h1 {
+      font-size: 50px;
+      margin-bottom: 10px;
+    }
+
+    .hero-content p {
+      font-size: 18px;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    /* ===== Statistik Section ===== */
+    .stats {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+      padding: 40px 20px;
+      background-color: white;
+      margin-top: -50px;
+      position: relative;
+      z-index: 3;
+      border-radius: 20px 20px 0 0;
+    }
+
+    .card {
+      background-color: #fff;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      border-radius: 12px;
+      text-align: center;
+      padding: 25px;
+      width: 180px;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card i {
+      font-size: 35px;
+      color: #a50000;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      font-size: 22px;
+      margin-bottom: 5px;
+      color: #333;
+    }
+
+    .card p {
+      color: #555;
+      font-weight: 500;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      background-color: #a50000;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">SMP Negeri 42 Jakarta</div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="profil.html">Profil</a></li>
+      <li><a href="#">Ekstrakurikuler</a></li>
+      <li><a href="#">Kontak</a></li>
+      <li><a href="#">PPDB</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>SMP Negeri 42 Jakarta</h1>
+      <p>Membangun generasi unggul, cerdas, dan berkarakter menuju masa depan gemilang.</p>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="card">
+      <i class="fa-solid fa-user-graduate"></i>
+      <h3>850</h3>
+      <p>Siswa Aktif</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-chalkboard-user"></i>
+      <h3>45</h3>
+      <p>Guru</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-users-gear"></i>
+      <h3>12</h3>
+      <p>Staf</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-masks-theater"></i>
+      <h3>6</h3>
+      <p>Ekstrakurikuler</p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 SMP Negeri 42 Jakarta. Semua Hak Dilindungi.
+  </footer>
+
+</body>
+</html>

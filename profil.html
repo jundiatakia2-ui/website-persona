@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Sekolah - SMP Negeri 42 Jakarta</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #f8f9fa;
+      line-height: 1.6;
+    }
+
+    /* ===== Navbar ===== */
+    nav {
+      background-color: #a50000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      color: white;
+    }
+
+    nav .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      text-decoration: underline;
+    }
+
+    /* ===== Header ===== */
+    .header {
+      background: url('https://images.unsplash.com/photo-1596495577886-d920f1fb7238?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat;
+      height: 45vh;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      position: relative;
+    }
+
+    .header::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.5);
+    }
+
+    .header h1 {
+      position: relative;
+      z-index: 2;
+      font-size: 42px;
+      font-weight: bold;
+    }
+
+    /* ===== Profil ===== */
+    .profil {
+      padding: 50px 60px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .profil img {
+      width: 400px;
+      border-radius: 15px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+    }
+
+    .profil-text {
+      max-width: 600px;
+    }
+
+    .profil-text h2 {
+      color: #a50000;
+      margin-bottom: 15px;
+    }
+
+    .profil-text p {
+      color: #444;
+      font-size: 16px;
+    }
+
+    /* ===== Fasilitas ===== */
+    .fasilitas {
+      background: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .fasilitas h2 {
+      color: #a50000;
+      margin-bottom: 25px;
+    }
+
+    .fasilitas-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+    }
+
+    .fasilitas-item {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      width: 220px;
+      padding: 20px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .fasilitas-item:hover {
+      transform: translateY(-5px);
+    }
+
+    .fasilitas-item i {
+      font-size: 35px;
+      color: #a50000;
+      margin-bottom: 10px;
+    }
+
+    .fasilitas-item p {
+      font-weight: 500;
+      color: #333;
+    }
+
+    footer {
+      background-color: #a50000;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigasi -->
+  <nav>
+    <div class="logo">SMP Negeri 42 Jakarta</div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="profil.html">Profil</a></li>
+      <li><a href="ekstrakurikuler.html">Ekstrakurikuler</a></li>
+      <li><a href="ppdb.html">PPDB</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <!-- Header -->
+  <section class="header">
+    <h1>Profil Sekolah</h1>
+  </section>
+
+  <!-- Profil -->
+  <section class="profil">
+    <img src="siswa.jpg" alt="Siswa SMP Indonesia">
+    <div class="profil-text">
+      <h2>Tentang SMP Negeri 42 Jakarta</h2>
+      <p>
+        SMP Negeri 42 Jakarta berdiri sejak tahun 1982 dan telah menjadi sekolah unggulan di wilayah Jakarta Timur.
+        Sekolah ini memiliki visi untuk membentuk generasi yang beriman, berilmu, berkarakter, dan berwawasan global.
+        Dengan tenaga pendidik profesional, fasilitas modern, dan lingkungan belajar yang nyaman, SMP 42 terus berkomitmen
+        memberikan pendidikan terbaik bagi peserta didik.
+      </p>
+    </div>
+  </section>
+
+  <!-- Fasilitas -->
+  <section class="fasilitas">
+    <h2>Fasilitas Sekolah</h2>
+    <div class="fasilitas-list">
+      <div class="fasilitas-item">
+        <i class="fa-solid fa-book-open"></i>
+        <p>Perpustakaan Modern</p>
+      </div>
+      <div class="fasilitas-item">
+        <i class="fa-solid fa-flask"></i>
+        <p>Laboratorium IPA</p>
+      </div>
+      <div class="fasilitas-item">
+        <i class="fa-solid fa-computer"></i>
+        <p>Laboratorium Komputer</p>
+      </div>
+      <div class="fasilitas-item">
+        <i class="fa-solid fa-basketball"></i>
+        <p>Lapangan Olahraga</p>
+      </div>
+      <div class="fasilitas-item">
+        <i class="fa-solid fa-mosque"></i>
+        <p>Mushola</p>
+      </div>
+      <div class="fasilitas-item">
+        <i class="fa-solid fa-utensils"></i>
+        <p>Kantin Sehat</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 SMP Negeri 42 Jakarta. Semua Hak Dilindungi.
+  </footer>
+
+</body>
+</html>
